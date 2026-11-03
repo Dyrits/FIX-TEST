@@ -68,3 +68,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Dependency verification (November 2026)
+
+Use Node.js 26.13.0 LTS, `npm ci` and `npm run test:dependencies`. Compatible dependency patches clear the four critical local audit findings; 69 findings, including high-severity findings, remain. The production build passes. The HTTP test covers the works API and contact route with a stub mail sender: it sends no email. No SMTP service or hosted deployment was tested. The Nodemailer major-version upgrade remains pending.
